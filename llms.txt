@@ -1,0 +1,25 @@
+# FPS Sensitivity & eDPI Converter (2026)
+
+> Free, zero-login client-side mouse sensitivity, eDPI, and cm/360° converter across 9 games: Valorant, CS2, Apex Legends, Overwatch 2, Call of Duty / Warzone, Fortnite, Rainbow Six Siege, Roblox, and Minecraft Java.
+
+## Key Formulas
+- cm/360° = (360 / (Sensitivity * Yaw * DPI)) * 2.54
+- Valorant to CS2 / Apex = Valorant * 3.181818 (0.07 / 0.022)
+- CS2 / Apex to Valorant = CS2 / 3.181818
+- Valorant to Roblox = Valorant * 0.486111 (0.07 / 0.144)
+- eDPI = Mouse DPI * In-Game Sensitivity
+
+## Localized Editions
+- English: https://acfun233333-boop.github.io/fps-sensitivity-converter/
+- Simplified Chinese (中文版): https://acfun233333-boop.github.io/fps-sensitivity-converter/zh/
+- Japanese (日本語版): https://acfun233333-boop.github.io/fps-sensitivity-converter/ja/
+- Spanish (Español): https://acfun233333-boop.github.io/fps-sensitivity-converter/es/
+- Portuguese (Português): https://acfun233333-boop.github.io/fps-sensitivity-converter/pt/
+
+## Conversion Guides
+- https://acfun233333-boop.github.io/fps-sensitivity-converter/valorant-to-cs2-sensitivity.html
+- https://acfun233333-boop.github.io/fps-sensitivity-converter/cs2-to-valorant-sensitivity.html
+- https://acfun233333-boop.github.io/fps-sensitivity-converter/valorant-to-apex-sensitivity.html
+- https://acfun233333-boop.github.io/fps-sensitivity-converter/valorant-to-roblox-sensitivity.html
+- https://acfun233333-boop.github.io/fps-sensitivity-converter/edpi-calculator-valorant-cs2.html
+- https://acfun233333-boop.github.io/fps-sensitivity-converter/cm-per-360-calculator.html
