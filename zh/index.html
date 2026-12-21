@@ -30,17 +30,6 @@
   <meta name="theme-color" content="#080c14">
   <link rel="stylesheet" href="../style.css">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "FPS 鼠标灵敏度换算器 & eDPI / 360°转身距离计算器（瓦罗兰特/CS2/Apex/Roblox）", "inLanguage": "zh-CN", "url": "https://acfun233333-boop.github.io/fps-sensitivity-converter/zh/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web Browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": ["https://github.com/acfun233333-boop/fps-sensitivity-converter", "https://acfun233333-boop.github.io/", "https://x.com/acfun233333", "https://www.youtube.com/channel/UCQsOxwZiutK7XZDZH1ahN2w"], "description": "免费在线 FPS 鼠标灵敏度转换器与 eDPI、cm/360° 转身距离计算器！支持无畏契约(Valorant)、CS2、Apex、守望先锋2、堡垒之夜、使命召唤、彩六、Roblox 与我的世界 9 款游戏精准 1:1 互转。"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "无畏契约 (Valorant) 灵敏度怎么换算成 CS2？", "acceptedAnswer": {"@type": "Answer", "text": "同 DPI 下直接用无畏契约灵敏度乘以 3.181818。例如无畏契约 0.35 灵敏度对应 CS2 和 Apex Legends 的 1.114 灵敏度。"}}, {"@type": "Question", "name": "无畏契约和 CS2 职业选手常用的 eDPI 范围是多少？", "acceptedAnswer": {"@type": "Answer", "text": "无畏契约职业选手主流 eDPI 在 200–360 之间，CS2 职业选手主流在 640–1,150 之间，对应的 360° 物理转身距离约为 28–52 厘米。"}}, {"@type": "Question", "name": "鼠标从 800 DPI 换成 1600 DPI 灵敏度怎么调？", "acceptedAnswer": {"@type": "Answer", "text": "DPI 翻倍时将游戏内灵敏度减半即可保持完全一致的 eDPI 与 cm/360° 手感，同时能小幅降低鼠标传感器输入延迟。"}}]}]}</script>
-<style data-matrix-css="1">
-@media (max-width: 760px) {
-  .ad-banner-728 { max-width: 100% !important; overflow-x: auto !important; justify-content: flex-start !important; -webkit-overflow-scrolling: touch; }
-  .ad-banner-728 iframe { flex-shrink: 0; }
-}
-.matrix-family-card { margin: 22px auto 16px; padding: 18px 20px; border-radius: 14px; border: 1px solid rgba(148,163,184,0.28); background: rgba(15,23,42,0.06); }
-.matrix-family-card h2 { margin: 0 0 12px; font-size: 1.05rem; line-height: 1.35; }
-.matrix-family-links { display: flex; flex-wrap: wrap; gap: 10px; }
-.matrix-family-links a { display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; text-decoration: none; border: 1px solid rgba(148,163,184,0.35); background: rgba(255,255,255,0.08); color: inherit; transition: transform .15s ease, border-color .15s ease; }
-.matrix-family-links a:hover { transform: translateY(-1px); border-color: rgba(56,189,248,0.75); }
-</style>
 </head>
 <body>
   <header class="header">
@@ -113,7 +102,7 @@
           </div>
           <div class="stat-grid">
             <div class="stat"><div class="stat-k">360° 物理转身距离</div><div class="stat-v" id="resCm">46.65 cm</div></div>
-            <div class="stat"><div class="stat-k">180° 拉枪距离</div><div class="stat-v" id="resHalf">23.32 cm</div></div>
+            <div class="stat"><div class="stat-k">180° 拉枪距离</div><div class="stat-v" id="resHalf">23.33 cm</div></div>
             <div class="stat"><div class="stat-k">目标游戏 eDPI</div><div class="stat-v" id="resEdpi">891</div></div>
             <div class="stat"><div class="stat-k">等效瓦罗兰特 eDPI</div><div class="stat-v" id="resValEdpi">280</div></div>
             <div class="stat"><div class="stat-k">等效 CS2 eDPI</div><div class="stat-v" id="resCsEdpi">891</div></div>
@@ -183,52 +172,5 @@
   </main>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="../app.js"></script>
-<script data-matrix-ga="1">
-(function(){
-  if (window.__matrixGaBound) return;
-  window.__matrixGaBound = true;
-  var siteSlug = (location.pathname.split('/').filter(Boolean)[0]) || 'root';
-  var lastToolTs = 0;
-  function sendEvt(name, params) {
-    try {
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', name, Object.assign({ site_slug: siteSlug }, params || {}));
-      }
-    } catch (e) {}
-  }
-  document.addEventListener('click', function(e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-    if (a) {
-      var href = a.getAttribute('href') || '';
-      if (a.hasAttribute('data-matrix-link') || (href.indexOf('acfun233333-boop.github.io/') !== -1 && href.indexOf('/' + siteSlug + '/') === -1)) {
-        var m = href.match(/github\.io\/([^\/?#]+)/);
-        sendEvt('matrix_cross_click', { target_site: m ? m[1] : href, link_text: (a.textContent || '').trim().slice(0, 60) });
-      }
-      return;
-    }
-    var btn = e.target && e.target.closest ? e.target.closest('button, [role="button"]') : null;
-    if (!btn) return;
-    var label = ((btn.id || '') + ' ' + (btn.textContent || '')).toLowerCase();
-    if (/download|share|copy|png|export|certificate|challenge|导出|下载|分享|复制|证书/.test(label)) {
-      sendEvt('share_or_download', { action_label: (btn.id || btn.textContent || '').trim().slice(0, 60) });
-    } else {
-      var now = Date.now();
-      if (now - lastToolTs > 4000) {
-        lastToolTs = now;
-        sendEvt('tool_use', { action_label: (btn.id || btn.textContent || '').trim().slice(0, 60) });
-      }
-    }
-  }, { passive: true });
-  document.addEventListener('change', function(e) {
-    var el = e.target;
-    if (!el || !/^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName)) return;
-    var now = Date.now();
-    if (now - lastToolTs > 4000) {
-      lastToolTs = now;
-      sendEvt('tool_use', { action_label: (el.id || el.name || el.tagName).slice(0, 60) });
-    }
-  }, { passive: true });
-})();
-</script>
 </body>
 </html>
