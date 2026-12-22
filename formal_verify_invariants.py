@@ -426,8 +426,14 @@ def prove_inv9_formatting_and_xss_safety() -> str:
 
 def prove_inv10_seo_and_static_tables() -> str:
     """INV-10: All 11 HTML pages & 6 pSEO tables mathematically match production app.js and preserve SEO/ads."""
-    pages = sorted(ROOT.rglob("*.html"))
-    assert len(pages) == 11, f"Expected 11 HTML pages, found {len(pages)}"
+    all_pages = sorted(ROOT.rglob("*.html"))
+    legal_pages = [p for p in all_pages if p.name in ("privacy.html", "terms.html")]
+    pages = [p for p in all_pages if p.name not in ("privacy.html", "terms.html")]
+    assert len(legal_pages) == 2, f"Expected 2 legal pages, found {len(legal_pages)}"
+    for lp in legal_pages:
+        lhtml = lp.read_text(encoding="utf-8")
+        assert re.search(r"<h1>[^<]+</h1>", lhtml) and 'rel="canonical"' in lhtml and "G-F8TZXJ3XPX" in lhtml, f"Invalid legal page {lp}"
+    assert len(pages) == 11, f"Expected 11 tool/i18n HTML pages, found {len(pages)}"
     for p in pages:
         rel = p.relative_to(ROOT).as_posix()
         html = p.read_text(encoding="utf-8")
